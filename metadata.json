@@ -1,0 +1,6 @@
+{
+  "name": "Swiggy CampusBite",
+  "description": "Campus-exclusive collective food ordering platform for college hostel students, restaurant partners, and Swiggy unit-economics analytics (simulated prototype).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
